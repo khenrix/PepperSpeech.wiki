@@ -21,7 +21,8 @@ Good bye
 ### Change language
 If you want to recognize another language than english you need to change the speach recognition model. Here are some models from cmusphinx trained on different languages. 
 Download the model you want and extract the files. Then replace the content in the "language_model" folder with the extracted files.  
-<br>
+<br>  
+
 :gear: &nbsp; [Model Downloads](https://sourceforge.net/projects/cmusphinx/files/Acoustic%20and%20Language%20Models/) 
 <br>  
 <br>
