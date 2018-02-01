@@ -3,8 +3,6 @@
   
 :book: &nbsp; [General dependencies and CMU Sphinx guide](http://jrmeyer.github.io/asr/2016/01/08/Installing-CMU-Sphinx-on-Ubuntu.html)
   
-<br>
-
 ### Requirements
 
 * gcc
@@ -39,13 +37,13 @@ wget https://developer.softbankrobotics.com/Software/Python/2.5.5/Linux/pynaoqi-
 sudo tar --directory=/opt -xvf pynaoqi-python2.7-2.5.5.5-linux64.tar.gz
 echo "export PYTHONPATH=${PYTHONPATH}:/opt/pynaoqi-python2.7-2.5.5.5-linux64/lib/python2.7/site-packages" | sudo tee -a ~/.bashrc
 ```
-<br>
+<br>  
+
 ## CMU Sphinx (speech recognition)
 > CMU Sphinx is a toolkit with a number of packages for different tasks and applications. We will use Pocketsphinx and Sphinxbase for speech recognition.
 
 :book: &nbsp; [PocketSphinx guide by cmusphinx](https://cmusphinx.github.io/wiki/tutorialpocketsphinx/)
   
-<br>
 ### Requirements
 
 * Pocketsphinx — recognizer library written in C.
@@ -90,19 +88,20 @@ sudo ldconfig
 echo "PocketSphinx installed"
 ```
   
-<br>
+<br>  
+
 ## GStreamer (audio streaming framework)
 > PocketSphinx support for the GStreamer streaming media framework. What this means is that the PocketSphinx decoder can be treated as an element in a media processing pipeline, specifically, one which filters audio into text.
 
 :book: &nbsp; [GStreamer guide by cmusphinx](https://cmusphinx.github.io/wiki/gstreamer/)
   
-<br>
 ### Requirements
 * gstreamer-1.0.pc
 * gstreamer-base-1.0.pc
 * gstreamer-plugins-base-1.0.pc
 
-<br>
+<br>  
+
 :book: &nbsp; [Here is a full installation guide](https://gstreamer.freedesktop.org/documentation/installing/on-linux.html)
 <br>
 ```
